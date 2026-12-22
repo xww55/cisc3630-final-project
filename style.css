@@ -14,6 +14,7 @@ body {
   text-align: center;
 }
 
+/* No bootstrap for now. Use nav element to provide a simple navigation bar. */
 nav {
   display: flex;
   flex-wrap: wrap;
@@ -35,6 +36,7 @@ ul, ol {
   list-style-position: inside;
 }
 
+/* Sub-labels as h2 */
 h2 { margin-bottom: 8px; }
 
 figure { margin: 24px 0; }
