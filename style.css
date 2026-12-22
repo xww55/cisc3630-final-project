@@ -1,12 +1,11 @@
-/* Style and outline of entire project, including colors, fonts, paddings, etc. */
-
+/* Controls the style and outline of entire project, including colors, fonts, paddings, etc. */
 :root {
-  --background: #d4986a;
-  --border-color: #b37a4f;
-  --border-width: 3px;
-  --corner-radius: 12px;
-  --text-color: #2b1608;
-  --box-color: #fff4e6;
+  background: #d4986a;
+  border-color: #b37a4f;
+  border-width: 8px;
+  corner-radius: 12px;
+  text-color: #000000;
+  box-color: #fff4e6;
 }
 
 /* Universal selector for every element on the page using asterik */
@@ -15,8 +14,7 @@
 body {
   margin: 0;
   padding: 50px 16px;
-  background: var(--background);
-  color: var(--text-color);
+  color: var(text-color);
   font-family: Georgia, "Times New Roman", serif;
   line-height: 1.6;
   text-align: center;
@@ -29,7 +27,7 @@ nav {
   gap: 8px 24px;
 }
 
-nav a { color: var(--text-color); }
+nav a { color: var(text-color); }
 nav a[aria-current="page"] { font-weight: bold; text-decoration-thickness: 3px; }
 
 main {
@@ -48,9 +46,9 @@ h2 { margin-bottom: 8px; }
 
 .text-box {
   padding: 16px 24px;
-  background: var(--box-color);
-  border: var(--border-width) solid var(--border-color);
-  border-radius: var(--corner-radius);
+  background: var(box-color);
+  border: var(border-width) solid var(border-color);
+  border-radius: var(corner-radius);
 }
 
 figure { margin: 24px 0; }
@@ -58,11 +56,11 @@ figure { margin: 24px 0; }
 img {
   max-width: 100%;
   max-height: 500px;
-  border: var(--border-width) solid var(--border-color);
-  border-radius: var(--corner-radius);
+  border: var(border-width) solid var(border-color);
+  border-radius: var(corner-radius);
 }
 
 .missing-image {
   padding: 24px;
-  border: var(--border-width) dashed var(--text-color);
+  border: var(border-width) dashed var(text-color);
 }
